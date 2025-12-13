@@ -34,6 +34,9 @@ walkmanAesthetic.jpg
 walkmanBuy.jpg 
     https://walkman-archive.com/gadgets/walkman_sony_01_tps-l2_eng_v3.htm
 
+favicon.ico
+    https://www.sony.co.jp/en/
+
 OTHER------------------------------------------------------------------------------------
 >in order accessed
     https://aleclownes.com/2017/02/01/crt-display.html
